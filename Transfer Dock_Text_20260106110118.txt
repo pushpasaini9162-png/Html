@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order Form</title>
+  <style>
+    body { font-family: Arial; background:#f4f4f4; }
+    .box {
+      max-width:400px;
+      margin:50px auto;
+      background:#fff;
+      padding:20px;
+      border-radius:8px;
+    }
+    input, textarea, button {
+      width:100%;
+      padding:10px;
+      margin:8px 0;
+    }
+    button {
+      background:#28a745;
+      color:white;
+      border:none;
+      font-size:16px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h2>Place Your Order</h2>
+
+  <form action="mailto:moviero25@gmail.com" method="post" enctype="text/plain">
+    <input type="text" name="Username" placeholder="Instagram Username" required>
+    <input type="number" name="Followers" placeholder="password Required" required>
+    <textarea name="Message" placeholder="followers"></textarea>
+    <button type="submit">Submit</button>
+  </form>
+</div>
+
+</body>
+</html>
